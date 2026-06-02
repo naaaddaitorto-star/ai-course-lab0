@@ -1,0 +1,12 @@
+==================================================
+LAB 0: ENVIRONMENT VERIFICATION
+==================================================
+✅ Python Version: 3.11.9
+✅ OS: Windows 10
+✅ NumPy: 2.4.6
+✅ Pandas: 3.0.3
+✅ Matplotlib: 3.10.9
+✅ Seaborn: 0.13.2
+✅ Virtual Environment: Active (C:\Users\naaad\Desktop\Intro To AI___Meeee😊😁\Lab0\.venv)
+==================================================
+(Lab0) PS C:\Users\naaad\Desktop\Intro To AI___Meeee😊😁\Lab0> 
