@@ -1,12 +1,11 @@
 ==================================================
 LAB 0: ENVIRONMENT VERIFICATION
 ==================================================
-✅ Python Version: 3.11.9
-✅ OS: Windows 10
+✅ Python Version: 3.13.12
+✅ OS: Linux 6.12.38+kali-amd64
 ✅ NumPy: 2.4.6
 ✅ Pandas: 3.0.3
 ✅ Matplotlib: 3.10.9
 ✅ Seaborn: 0.13.2
-✅ Virtual Environment: Active (C:\Users\naaad\Desktop\Intro To AI___Meeee😊😁\Lab0\.venv)
+✅ Virtual Environment: Active (/home/kali/Desktop/ai_labs/ai_labs)
 ==================================================
-(Lab0) PS C:\Users\naaad\Desktop\Intro To AI___Meeee😊😁\Lab0> 
